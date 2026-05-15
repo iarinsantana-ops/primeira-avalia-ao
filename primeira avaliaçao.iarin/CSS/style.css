@@ -1,0 +1,19 @@
+
+body{
+    background-color: rgb(184, 176, 122);
+}
+h1{
+    text-align: center;
+    text-transform: uppercase;
+    color: rgb(255, 255, 255);
+}
+p{
+    text-align: center;
+    text-indent: 45%;
+    text-align: justify;
+    letter-spacing: 3px;
+}
+button{
+    color: rgb(0, 0, 0);
+    box-shadow: 5px;
+}
